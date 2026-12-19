@@ -26,6 +26,10 @@ Unreleased
 
 - Drop support for Python 3.10. {pr}`3920` {pr}`3921`
 
+- With ``show_envvar=True``, the error hint for a missing option names the
+  environment variable derived from ``auto_envvar_prefix``, matching the
+  help output. {issue}`3914`
+
 - Remove deprecated classes and functions: {pr}`3929`
 
   - `BaseCommand`, deprecated in 8.2, is removed. Use {class}`Command`
